@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.UPNFit" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Colores principales modo oscuro -->
+        <item name="colorPrimary">@color/black</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+
+        <!-- Colores secundarios -->
+        <item name="colorSecondary">@color/verde_botón</item>
+        <item name="colorOnSecondary">@color/blanco</item>
+
+        <!-- Fondo -->
+        <item name="android:windowBackground">@color/black</item>
+        <item name="android:textColor">@color/blanco</item>
+    </style>
+</resources>
